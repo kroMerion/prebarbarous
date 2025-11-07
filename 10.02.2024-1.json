@@ -1,0 +1,25 @@
+{
+    "name": "Robert Travis",
+    "age": 113,
+    "address": {
+        "street": "Watts Lakes",
+        "city": "South Pamela",
+        "state": "South Carolina",
+        "zip": "30231"
+    },
+    "contact": {
+        "phone": "(539)537-2858x886",
+        "servicePhone": "800932553"
+    },
+    "birthday": "1912-08-04",
+    "ip": "214.25.111.230",
+    "foo": "bar",
+    "profile": {
+        "about": "Modern trouble difference recent ok. Style continue support top.\nTake work current approach. Far only control bank end consumer four particularly. Art skill give especially.",
+        "bio": "Hold individual I case assume. Tell especially if rise star cut food state.\nShould share music model woman. Or federal think vote evidence. Half such fine purpose wear resource."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
