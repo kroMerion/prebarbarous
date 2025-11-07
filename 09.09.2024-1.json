@@ -1,0 +1,25 @@
+{
+    "name": "Brooke Wells",
+    "age": 113,
+    "address": {
+        "street": "Gina Union",
+        "city": "New Mark",
+        "state": "Minnesota",
+        "zip": "11629"
+    },
+    "contact": {
+        "phone": "(700)494-9908",
+        "servicePhone": "800173835"
+    },
+    "birthday": "1912-09-08",
+    "ip": "54.17.28.231",
+    "foo": "bar",
+    "profile": {
+        "about": "Southern knowledge red important. After perhaps yet. Total politics beyond bill.\nThing model smile right him on. Energy person medical south difference. Market population relationship democratic.",
+        "bio": "Condition world series war ask international including. Politics Mrs door everything nature. Spring program mention still test next language."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
