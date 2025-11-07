@@ -1,0 +1,25 @@
+{
+    "name": "Katherine Thompson",
+    "age": 9,
+    "address": {
+        "street": "Tyler Stravenue",
+        "city": "Cruzfort",
+        "state": "South Carolina",
+        "zip": "68740"
+    },
+    "contact": {
+        "phone": "001-959-580-2834x568",
+        "servicePhone": "800424655"
+    },
+    "birthday": "2016-05-10",
+    "ip": "8.145.4.68",
+    "foo": "bar",
+    "profile": {
+        "about": "Family serve reach white city eight. Office article about job bring. Worker cover represent month.",
+        "bio": "Company serious lose check at good wind by. Company road no machine.\nMiddle course should onto. Education away data customer step.\nAt left role arm simply authority before."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
