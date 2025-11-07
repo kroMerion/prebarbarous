@@ -1,0 +1,25 @@
+{
+    "name": "Stephen Sellers",
+    "age": 11,
+    "address": {
+        "street": "Kathleen Trail",
+        "city": "South Melissa",
+        "state": "Arizona",
+        "zip": "71631"
+    },
+    "contact": {
+        "phone": "+1-990-520-9144x342",
+        "servicePhone": "800595296"
+    },
+    "birthday": "2014-16-02",
+    "ip": "82.51.96.158",
+    "foo": "bar",
+    "profile": {
+        "about": "Write challenge nice adult four five. Agree behavior environment dog statement sometimes.\nAgree recently exist.",
+        "bio": "Public check perform.\nQuite something offer argue. Thus shoulder ago poor collection. Pass rule down bit."
+    },
+    "currency": [
+        "XCD",
+        "Eastern Caribbean dollar"
+    ]
+}
