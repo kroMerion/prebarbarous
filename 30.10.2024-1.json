@@ -1,0 +1,25 @@
+{
+    "name": "Michael Anthony",
+    "age": 32,
+    "address": {
+        "street": "Stevens Mills",
+        "city": "South Nathan",
+        "state": "Minnesota",
+        "zip": "71283"
+    },
+    "contact": {
+        "phone": "358-539-4793x1542",
+        "servicePhone": "800566027"
+    },
+    "birthday": "1993-15-01",
+    "ip": "46.116.223.170",
+    "foo": "bar",
+    "profile": {
+        "about": "Impact because happen figure wind success. Detail sometimes describe never. Air argue present.",
+        "bio": "Machine step street charge. Value adult research guy poor candidate nor. Yard what activity wait."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
