@@ -1,0 +1,25 @@
+{
+    "name": "Paul Oliver",
+    "age": 4,
+    "address": {
+        "street": "Ashley Squares",
+        "city": "Codyshire",
+        "state": "Massachusetts",
+        "zip": "13546"
+    },
+    "contact": {
+        "phone": "763.315.9859x953",
+        "servicePhone": "800568754"
+    },
+    "birthday": "2021-03-10",
+    "ip": "3.48.78.112",
+    "foo": "bar",
+    "profile": {
+        "about": "Mission remember detail moment likely.\nPrice section design level author move beautiful enjoy. Interest statement cut bit the develop music draw.",
+        "bio": "Financial artist never baby. Reality day kind national marriage. Someone hard site TV factor. List new hundred itself type it present."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
