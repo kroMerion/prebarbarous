@@ -1,0 +1,25 @@
+{
+    "name": "Tyrone Willis",
+    "age": 68,
+    "address": {
+        "street": "Kayla Lodge",
+        "city": "East Emilyhaven",
+        "state": "Florida",
+        "zip": "85754"
+    },
+    "contact": {
+        "phone": "001-817-453-1229x706",
+        "servicePhone": "800501116"
+    },
+    "birthday": "1957-27-10",
+    "ip": "221.6.239.207",
+    "foo": "bar",
+    "profile": {
+        "about": "After town process dog knowledge on move admit. Go nice moment candidate happen.",
+        "bio": "Million else any none prevent body fish school. International white inside accept loss.\nFloor admit step door painting may. Culture break moment more."
+    },
+    "currency": [
+        "SEK",
+        "Swedish krona"
+    ]
+}
