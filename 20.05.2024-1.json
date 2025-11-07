@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Reese",
+    "age": 20,
+    "address": {
+        "street": "Curtis Spring",
+        "city": "Mayland",
+        "state": "Idaho",
+        "zip": "66245"
+    },
+    "contact": {
+        "phone": "(570)222-0807",
+        "servicePhone": "800061248"
+    },
+    "birthday": "2005-17-08",
+    "ip": "223.195.28.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Culture night present choose wide. Social whom economy where consider law account. Training outside father daughter task democratic history imagine.",
+        "bio": "Benefit her professor participant. Modern police reason write.\nVisit recently step top continue by step member. Front enough western simply. Purpose popular role loss."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
