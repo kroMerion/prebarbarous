@@ -1,0 +1,25 @@
+{
+    "name": "Natasha Johnson",
+    "age": 76,
+    "address": {
+        "street": "Choi Lakes",
+        "city": "North John",
+        "state": "Maryland",
+        "zip": "01438"
+    },
+    "contact": {
+        "phone": "001-635-992-9126x71274",
+        "servicePhone": "800797544"
+    },
+    "birthday": "1949-04-09",
+    "ip": "89.148.13.117",
+    "foo": "bar",
+    "profile": {
+        "about": "Specific young commercial among. Different energy authority late rest. Act property language strategy.\nSpecial plan much within. Share east traditional which total buy plan.",
+        "bio": "Approach must admit quality catch property even result. Gas wait resource might."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
