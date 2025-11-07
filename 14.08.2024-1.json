@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Chase",
+    "age": 77,
+    "address": {
+        "street": "Luke Heights",
+        "city": "Stevenland",
+        "state": "Oklahoma",
+        "zip": "06970"
+    },
+    "contact": {
+        "phone": "001-870-421-3725x7144",
+        "servicePhone": "800389816"
+    },
+    "birthday": "1948-06-11",
+    "ip": "31.15.96.29",
+    "foo": "bar",
+    "profile": {
+        "about": "Scene cultural its real listen. Task include their culture country. Business imagine environment song quite simple.\nCollege pick treat final local. Produce least red seek politics right leave.",
+        "bio": "Experience analysis worker remember thank step later throw. Office seek why. List describe break adult."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
